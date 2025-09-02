@@ -6,7 +6,7 @@ function EmployeeList() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    // ✅ No () after Leave_Management_Service
+    
     Leave_Management_Service().getAllEmployees()
       .then((response) => {
         setEmployees(response.data);

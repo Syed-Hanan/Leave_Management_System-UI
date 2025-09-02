@@ -10,7 +10,7 @@ function HolidayList() {
     Leave_Management_Service()
       .getHolidays()
       .then((response) => {
-        console.log("Fetched holidays:", response.data); // Debug
+        console.log("Fetched holidays:", response.data); 
         setHolidays(response.data);
         setLoading(false);
       })

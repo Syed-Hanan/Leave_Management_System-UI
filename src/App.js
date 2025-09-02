@@ -10,14 +10,14 @@ function App() {
   return (
     <Router>
       <Routes>
-        {/* Login Route */}
+       
         <Route path="/" element={<Login />} />
 
-        {/* Dashboards */}
+        
         <Route path="/employee-dashboard" element={<EmployeeDashboard />} />
         <Route path="/manager-dashboard" element={<ManagerDashboard />} />
 
-        {/* Holiday List Route */}
+        
         <Route path="/holidays" element={<HolidayList />} />
         
       </Routes>
